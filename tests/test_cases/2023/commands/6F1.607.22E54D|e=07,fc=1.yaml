@@ -1,0 +1,25 @@
+command_id: 6F1.607.22E54D|e=07,fc=1
+test_cases:
+- expected_values:
+    I4_HVBAT_V: 366.11
+  response: 607F10562E54D8F03
+- expected_values:
+    I4_HVBAT_V: 376.32
+  response: 607F10562E54D9300
+- expected_values:
+    I4_HVBAT_V: 386.52
+  response: 607F10562E54D96FC
+- expected_values:
+    I4_HVBAT_V: 395.68
+  response: 607F10562E54D9A90
+- expected_values:
+    I4_HVBAT_V: 382.6
+  response: |-
+    607F1100962DDBC0000
+    607F12100000000FFFF
+    607F1100962E5CE0A49
+    607F1210A150A91FFFF
+    607F1100762E5C718E8
+    607F1212F70FFFFFFFF
+    607F10562E54D956C
+    607F10562E54D9574

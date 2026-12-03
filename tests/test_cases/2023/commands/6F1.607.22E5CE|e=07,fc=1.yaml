@@ -1,0 +1,58 @@
+command_id: 6F1.607.22E5CE|e=07,fc=1
+test_cases:
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 27.02
+    I4_HVBAT_C_SOC_MIN: 25.78
+    I4_HVBAT_SOC: 26.3
+  response: |-
+    607F1100962E5CE0A46
+    607F1210A120A8EFFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 27.52
+    I4_HVBAT_C_SOC_MIN: 26.29
+    I4_HVBAT_SOC: 26.82
+  response: |-
+    607F1100962E5CE0A7A
+    607F1210A450AC0FFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 28.82
+    I4_HVBAT_C_SOC_MIN: 27.63
+    I4_HVBAT_SOC: 28.14
+  response: |-
+    607F1100962E5CE0AFE
+    607F1210ACB0B42FFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 29.8
+    I4_HVBAT_C_SOC_MIN: 28.64
+    I4_HVBAT_SOC: 29.15
+  response: |-
+    607F1100962E5CE0B63
+    607F1210B300BA4FFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 35.19
+    I4_HVBAT_C_SOC_MIN: 34.2
+    I4_HVBAT_SOC: 34.66
+  response: |-
+    607F1100962E5CE0D8A
+    607F1210D5C0DBFFFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 36.38
+    I4_HVBAT_C_SOC_MIN: 35.43
+    I4_HVBAT_SOC: 35.88
+  response: |-
+    607F1100962E5CE0E04
+    607F1210DD70E36FFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 36.46
+    I4_HVBAT_C_SOC_MIN: 35.51
+    I4_HVBAT_SOC: 35.96
+  response: |-
+    607F1100962E5CE0E0C
+    607F1210DDF0E3EFFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 38.08
+    I4_HVBAT_C_SOC_MIN: 37.2
+    I4_HVBAT_SOC: 37.62
+  response: |-
+    607F1100962E5CE0EB2
+    607F1210E880EE0FFFF

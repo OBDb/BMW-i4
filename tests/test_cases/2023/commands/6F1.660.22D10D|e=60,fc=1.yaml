@@ -1,0 +1,26 @@
+command_id: 6F1.660.22D10D|e=60,fc=1
+test_cases:
+- expected_values:
+    I4_ODO1: 74237
+    I4_ODO2: 74237
+  response: |-
+    660F1100B62D10D0001
+    660F12121FD000121FD
+- expected_values:
+    I4_ODO1: 74239
+    I4_ODO2: 74239
+  response: |-
+    660F1100B62D10D0001
+    660F12121FF000121FF
+- expected_values:
+    I4_ODO1: 74240
+    I4_ODO2: 74240
+  response: |-
+    660F1100B62D10D0001
+    660F121220000012200
+- expected_values:
+    I4_ODO1: 74272
+    I4_ODO2: 74272
+  response: |-
+    660F1100B62D10D0001
+    660F121222000012220
