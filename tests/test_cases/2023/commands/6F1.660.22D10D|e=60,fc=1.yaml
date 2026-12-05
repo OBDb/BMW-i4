@@ -24,3 +24,9 @@ test_cases:
   response: |-
     660F1100B62D10D0001
     660F121223000012230
+- expected_values:
+    I4_ODO1: 110848
+    I4_ODO2: 110848
+  response: |-
+    660F1100B62D10D0001
+    660F121B1000001B100
