@@ -36,3 +36,9 @@ test_cases:
   response: |-
     607F1100762E5C72AAB
     607F121308EFFFFFFFF
+- expected_values:
+    I4_HVBAT_E_CAP: 65.36
+    I4_HVBAT_E_STORED: 60.17
+  response: |-
+    607F1100762E5C72B09
+    607F1212D10FFFFFFFF
