@@ -56,3 +56,17 @@ test_cases:
   response: |-
     607F1100962E5CE0ED4
     607F1210EAA0EF9FFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 82.34
+    I4_HVBAT_C_SOC_MIN: 81.86
+    I4_HVBAT_SOC: 82.11
+  response: |-
+    607F1100962E5CE2013
+    607F1211FFA202AFFFF
+- expected_values:
+    I4_HVBAT_C_SOC_MAX: 82.48
+    I4_HVBAT_C_SOC_MIN: 82
+    I4_HVBAT_SOC: 82.25
+  response: |-
+    607F1100962E5CE2021
+    607F12120082038FFFF
