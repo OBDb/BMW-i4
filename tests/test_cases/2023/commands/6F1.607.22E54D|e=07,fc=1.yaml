@@ -10,8 +10,8 @@ test_cases:
     I4_HVBAT_V: 391.66
   response: 607F10562E54D98FE
 - expected_values:
-    I4_HVBAT_V: 395.68
-  response: 607F10562E54D9A90
+    I4_HVBAT_V: 437.86
+  response: 607F10562E54DAB0A
 - expected_values:
     I4_HVBAT_V: 382.6
   response: |-
