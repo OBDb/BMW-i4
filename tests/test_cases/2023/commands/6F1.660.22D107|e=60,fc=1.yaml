@@ -4,8 +4,8 @@ test_cases:
     I4_VSS: 0
   response: 660F10562D1070000
 - expected_values:
-    I4_VSS: 102.3
-  response: 660F10562D10703FF
+    I4_VSS: 76.7
+  response: 660F10562D10702FF
 - expected_values:
     I4_VSS: 128.7
   response: 660F10562D1070507
