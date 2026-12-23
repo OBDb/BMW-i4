@@ -16,10 +16,10 @@ test_cases:
     607F1100762E561FFFF
     607F1217378FFFFFFFF
 - expected_values:
-    I4_HVBAT_CURRENT: 40.49
+    I4_HVBAT_CURRENT: 40.79
   response: |-
     607F1100762E561FFFF
-    607F121F02FFFFFFFFF
+    607F121F011FFFFFFFF
 - expected_values:
     I4_HVBAT_CURRENT: 0.09
   response: |-
