@@ -7,12 +7,6 @@ test_cases:
     607F1100762E5C718E6
     607F1212F70FFFFFFFF
 - expected_values:
-    I4_HVBAT_E_CAP: 71.65
-    I4_HVBAT_E_STORED: 16.56
-  response: |-
-    607F1100762E5C71A00
-    607F1212F85FFFFFFFF
-- expected_values:
     I4_HVBAT_E_CAP: 71.75
     I4_HVBAT_E_STORED: 17.6
   response: |-
@@ -36,6 +30,12 @@ test_cases:
   response: |-
     607F1100762E5C71D42
     607F1213000FFFFFFFF
+- expected_values:
+    I4_HVBAT_E_CAP: 74.18
+    I4_HVBAT_E_STORED: 37.04
+  response: |-
+    607F1100762E5C72200
+    607F1213082FFFFFFFF
 - expected_values:
     I4_HVBAT_E_CAP: 65.36
     I4_HVBAT_E_STORED: 60.17
