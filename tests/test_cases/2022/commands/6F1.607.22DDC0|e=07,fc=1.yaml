@@ -1,0 +1,72 @@
+command_id: 6F1.607.22DDC0|e=07,fc=1
+test_cases:
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.95
+    I4_HVBAT_CT_MIN: -9.44
+    I4_HVBAT_T: -4.51
+  response: |-
+    607F1100A62DDC0FC50
+    607F121018BFE3D01FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.94
+    I4_HVBAT_CT_MIN: -9.4
+    I4_HVBAT_T: -4.5
+  response: |-
+    607F1100A62DDC0FC54
+    607F121018AFE3E01FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.92
+    I4_HVBAT_CT_MIN: -9.36
+    I4_HVBAT_T: -4.48
+  response: |-
+    607F1100A62DDC0FC58
+    607F1210188FE4001FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.91
+    I4_HVBAT_CT_MIN: -9.31
+    I4_HVBAT_T: -4.47
+  response: |-
+    607F1100A62DDC0FC5D
+    607F1210187FE4101FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.9
+    I4_HVBAT_CT_MIN: -9.26
+    I4_HVBAT_T: -4.45
+  response: |-
+    607F1100A62DDC0FC62
+    607F1210186FE4301FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.89
+    I4_HVBAT_CT_MIN: -9.21
+    I4_HVBAT_T: -4.43
+  response: |-
+    607F1100A62DDC0FC67
+    607F1210185FE4501FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.87
+    I4_HVBAT_CT_MIN: -9.16
+    I4_HVBAT_T: -4.41
+  response: |-
+    607F1100A62DDC0FC6C
+    607F1210183FE4701FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.86
+    I4_HVBAT_CT_MIN: -9.11
+    I4_HVBAT_T: -4.39
+  response: |-
+    607F1100A62DDC0FC71
+    607F1210182FE4901FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.85
+    I4_HVBAT_CT_MIN: -9.05
+    I4_HVBAT_T: -4.36
+  response: |-
+    607F1100A62DDC0FC77
+    607F1210181FE4C01FF
+- expected_values:
+    I4_HVBAT_CT_MAX: 3.84
+    I4_HVBAT_CT_MIN: -9
+    I4_HVBAT_T: -4.34
+  response: |-
+    607F1100A62DDC0FC7C
+    607F1210180FE4E01FF
